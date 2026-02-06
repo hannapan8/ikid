@@ -39,17 +39,6 @@ struct ViewJoke: View {
                     HStack {
                         Spacer()
                         Button("Next") {
-//                            withAnimation() {
-//                                if (jokes.isEmpty) {
-//                                    return
-//                                }
-//                                if (showPunchline) {
-//                                    index = (index + 1) % jokes.count
-//                                    showPunchline = false
-//                                } else {
-//                                    showPunchline = true
-//                                }
-//                            }
                             if (jokes.isEmpty) {
                                 return
                             }
